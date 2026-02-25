@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title> Título da página </title>
+    </head>
+    <body>
+       <h1> Olá, mundo! </h1>
+        <p> Conteúdo principal do site </p>
+        <img src="c:\Users\PYETRODEASSISMARCUSS\Downloads\WhatsApp Image 2026-02-11 at 02.08.59.jpeg" alt=" BBNO$ ">
+    </body>
+</html>
